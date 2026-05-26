@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primera Página Web</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 40px;
+            background-color: #f4f4f4;
+        }
+        .contenedor {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+        }
+        button {
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>¡Hola, mundo!</h1>
+        <p>Este es un ejemplo básico de una página web estructurada con <strong>HTML</strong> y un poco de <strong>CSS</strong> para que se vea bien.</p>
+        
+        <h3>Cosas que puedes hacer:</h3>
+        <ul>
+            <li>Aprender etiquetas básicas.</li>
+            <li>Agregar imágenes y enlaces.</li>
+            <li>Darle estilo con CSS.</li>
+        </ul>
+
+        <button onclick="saludar()">¡Haz clic aquí!</button>
+    </div>
+
+    <script>
+        function saludar() {
+            alert("¡Hola! Estás dando tus primeros pasos en el desarrollo web.");
+        }
+    </script>
+
+</body>
+</html>
