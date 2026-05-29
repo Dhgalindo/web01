@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Sistema de Biblioteca</title>
+    <style>
+        /* Estilos generales de la página */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+        }
+        
+        .home-container {
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+        
+        .home-title {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+
+        .home-subtitle {
+            color: #7f8c8d;
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+        }
+         header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .cards-grid {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            width: 350px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .card-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background-color: #eaeaea;
+        }
+
+        .card-body {
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            text-align: left;
+        }
+
+        .card-body h3 {
+            margin: 0 0 10px 0;
+            color: #2c3e50;
+            font-size: 1.4rem;
+        }
+
+        .card-body p {
+            color: #555;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .btn-block {
+            display: block;
+            padding: 12px;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.2s;
+        }
+
+        .btn-block:hover {
+            background-color: #2980b9;
+        }
+        footer {
+            background-color: #34495e;
+            color: #bdc3c7;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+
+<div class="home-container">
+    <header></header>
+    <h1 class="home-title">📚 Sistema de Gestión de Biblioteca</h1>
+    <p class="home-subtitle">Selecciona una sección del catálogo para comenzar a administrar los registros:</p>
+    
+    <div class="cards-grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=500" alt="Autores" class="card-img">
+            <div class="card-body">
+                <h3>Gestión de Autores</h3>
+                <p>Administra el directorio de escritores. Aquí podrás registrar nuevos autores, editar sus datos biográficos o consultar su información en el sistema.</p>
+                <a href="{% url 'autor-list' %}" class="btn-block">Ingresar a Autores</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=500" alt="Libros" class="card-img">
+            <div class="card-body">
+                <h3>Catálogo de Libros</h3>
+                <p>Controla todo el inventario de la biblioteca. Registra títulos nuevos, gestiona sus asignaciones, ediciones, y mantén actualizado el catálogo disponible.</p>
+                <a href="{% url 'libro-list' %}" class="btn-block">Ingresar a Libros</a>
+            </div>
+        </div>
+    </div>
+    
+</div>
+<footer>
+        &copy; 2026 Sistema de Gestión de Biblioteca - Todos los derechos reservados.
+    </footer>
+</body>
+</html>
